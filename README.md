@@ -338,3 +338,9 @@ pytest tests/test_ocr.py -k "nombre_del_test" -v
 ### Prueba manual de la API
 
 La colección Bruno está en `docs/api/bruno/` (47 requests). Usar el entorno `local`. El request `login.bru` guarda el token automáticamente en `{{token}}`.
+
+---
+
+## Autoría
+
+Desarrollado por **Genghis Capella** ([@gcapella0](https://github.com/gcapella0)) como Trabajo de Grado de Ingeniería en Informática, Universidad Nacional Experimental de Guayana (UNEG), 2026.
